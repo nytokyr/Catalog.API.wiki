@@ -5,3 +5,6 @@ https://docs.microsoft.com/fr-fr/aspnet/core/tutorials/first-web-api?view=aspnet
 
 2. Création du premier microservice
 https://docs.microsoft.com/fr-fr/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/data-driven-crud-microservice
+
+3. Comment structurer les projets
+https://docs.microsoft.com/fr-fr/dotnet/core/porting/project-structure
